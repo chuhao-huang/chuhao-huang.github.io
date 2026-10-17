@@ -45,7 +45,7 @@ p {
 }
 
 .portrait {
-  width: 145px;
+  width: 170px;
   height: auto;
   border: 1px solid #888;
 }
@@ -141,7 +141,7 @@ footer {
   }
 
   .portrait {
-    width: 130px;
+    width: 150px;
     margin: 0.2em 0 1em;
   }
 }
